@@ -18,4 +18,4 @@ The program generates random network KPIs like latency, jitter, throughput and p
 
 3. Plots will be saved as images in the project folder.
 
-This project was created as a learning exercise for Python, data handling, and simple telecom analytics.
+
